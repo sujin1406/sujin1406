@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-labelledby="st-title">
+  <title id="st-title">Backend, Data &amp; Workflow Skills</title>
+  <defs>
+    <linearGradient id="st-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#190B12"/>
+      <stop offset="100%" stop-color="#10070C"/>
+    </linearGradient>
+    <radialGradient id="st-glow" cx="0.12" cy="0.14" r="0.6">
+      <stop offset="0%" stop-color="#701A3D" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#190B12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="st-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#451126" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; fill: #C77B9B; }
+    .title { font-size: 20px; font-weight: 700; fill: #F8F0F3; }
+    .item { font-size: 14.5px; font-weight: 600; fill: #F8F0F3; }
+    .sub { font-size: 11px; fill: #E5B5C7; opacity: 0.82; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="458.5" height="218.5" rx="14" fill="url(#st-bg)" stroke="#701A3D" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="458.5" height="218.5" rx="14" fill="url(#st-glow)"/>
+  <rect x="30" y="1" width="400" height="2" fill="url(#st-top)"/>
+
+  <!-- Header Icon: Layered Stack & API -->
+  <rect x="24" y="22" width="44" height="44" rx="11" fill="#451126" stroke="#701A3D" stroke-width="1"/>
+  <ellipse cx="46" cy="36" rx="10" ry="3.5" fill="none" stroke="#E5B5C7" stroke-width="1.6"/>
+  <path d="M36 36 V44 C36 46, 56 46, 56 44 V36" fill="none" stroke="#C77B9B" stroke-width="1.6"/>
+  <path d="M36 44 V52 C36 54, 56 54, 56 52 V44" fill="none" stroke="#C77B9B" stroke-width="1.6"/>
+
+  <text class="mono eyebrow" x="82" y="38">APIS, STORAGE &amp; DEVOPS</text>
+  <text class="sans title" x="82" y="61">Backend, Data &amp; Workflow</text>
+
+  <line x1="24" y1="80" x2="436" y2="80" stroke="#451126" stroke-width="1.2"/>
+
+  <!-- Pill 1: FastAPI & Streamlit -->
+  <rect x="24" y="96" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <path d="M49 110 L41 120 H47 L45 128 L53 118 H47 Z" fill="none" stroke="#E5B5C7" stroke-width="1.5" stroke-linejoin="round"/>
+  <text class="sans item" x="66" y="118">FastAPI &amp; UI</text>
+  <text class="sans sub" x="66" y="133">Streamlit · REST</text>
+
+  <!-- Pill 2: SQLite & Supabase -->
+  <rect x="238" y="96" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <rect x="253" y="111" width="16" height="16" rx="3" fill="none" stroke="#C77B9B" stroke-width="1.5"/>
+  <line x1="253" y1="116" x2="269" y2="116" stroke="#E5B5C7" stroke-width="1.3"/>
+  <line x1="261" y1="116" x2="261" y2="127" stroke="#C77B9B" stroke-width="1.3"/>
+  <text class="sans item" x="280" y="118">SQLite &amp; Postgres</text>
+  <text class="sans sub" x="280" y="133">Supabase Realtime</text>
+
+  <!-- Pill 3: Git & GitHub -->
+  <rect x="24" y="154" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <circle cx="43" cy="171" r="2.2" fill="#E5B5C7"/>
+  <circle cx="43" cy="183" r="2.2" fill="#E5B5C7"/>
+  <circle cx="52" cy="177" r="2.2" fill="#C77B9B"/>
+  <path d="M43 173 V181 M43 173 C46 173, 52 173, 52 175" fill="none" stroke="#C77B9B" stroke-width="1.5"/>
+  <text class="sans item" x="66" y="176">Git &amp; GitHub</text>
+  <text class="sans sub" x="66" y="191">Version Control</text>
+
+  <!-- Pill 4: VS Code & Docs -->
+  <rect x="238" y="154" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <path d="M254 172 L259 177 L254 182 M261 182 H268" fill="none" stroke="#E5B5C7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="sans item" x="280" y="176">VS Code &amp; Docs</text>
+  <text class="sans sub" x="280" y="191">Clean Architecture</text>
+</svg>

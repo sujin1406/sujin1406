@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-labelledby="sw-title">
+  <title id="sw-title">Web &amp; Mobile Engineering Skills</title>
+  <defs>
+    <linearGradient id="sw-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#190B12"/>
+      <stop offset="100%" stop-color="#10070C"/>
+    </linearGradient>
+    <radialGradient id="sw-glow" cx="0.12" cy="0.14" r="0.6">
+      <stop offset="0%" stop-color="#701A3D" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#190B12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sw-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#451126" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; fill: #C77B9B; }
+    .title { font-size: 20px; font-weight: 700; fill: #F8F0F3; }
+    .item { font-size: 14.5px; font-weight: 600; fill: #F8F0F3; }
+    .sub { font-size: 11px; fill: #E5B5C7; opacity: 0.82; }
+    @keyframes pulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    .glow-accent { animation: pulse 3.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect x="0.75" y="0.75" width="458.5" height="218.5" rx="14" fill="url(#sw-bg)" stroke="#701A3D" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="458.5" height="218.5" rx="14" fill="url(#sw-glow)"/>
+  <rect x="30" y="1" width="400" height="2" fill="url(#sw-top)"/>
+
+  <!-- Header Icon: Code Brackets & Browser -->
+  <rect x="24" y="22" width="44" height="44" rx="11" fill="#451126" stroke="#701A3D" stroke-width="1"/>
+  <path class="glow-accent" d="M39 38 L33 44 L39 50 M53 38 L59 44 L53 50 M48 36 L44 52" fill="none" stroke="#E5B5C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text class="mono eyebrow" x="82" y="38">FRONTEND &amp; CROSS-PLATFORM</text>
+  <text class="sans title" x="82" y="61">Web &amp; Mobile Engineering</text>
+
+  <line x1="24" y1="80" x2="436" y2="80" stroke="#451126" stroke-width="1.2"/>
+
+  <!-- Pill 1: HTML5 -->
+  <rect x="24" y="96" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <path d="M40 110 H54 L52.6 125.5 L47 127.5 L41.4 125.5 Z" fill="none" stroke="#C77B9B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M44 115 H50 M44.5 119 H49.5" stroke="#E5B5C7" stroke-width="1.4" stroke-linecap="round"/>
+  <text class="sans item" x="66" y="118">HTML5</text>
+  <text class="sans sub" x="66" y="133">Semantic UI</text>
+
+  <!-- Pill 2: CSS3 -->
+  <rect x="238" y="96" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <rect x="253" y="110" width="16" height="16" rx="3" fill="none" stroke="#C77B9B" stroke-width="1.6"/>
+  <path d="M257 115 H265 M257 119 H263 M257 123 H265" stroke="#E5B5C7" stroke-width="1.4" stroke-linecap="round"/>
+  <text class="sans item" x="280" y="118">CSS3</text>
+  <text class="sans sub" x="280" y="133">Responsive Design</text>
+
+  <!-- Pill 3: JavaScript / TS -->
+  <rect x="24" y="154" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <rect x="38" y="168" width="18" height="18" rx="4" fill="#451126" stroke="#C77B9B" stroke-width="1.3"/>
+  <text class="mono" x="47" y="181" text-anchor="middle" font-size="9.5" font-weight="700" fill="#F8F0F3">JS</text>
+  <text class="sans item" x="66" y="176">JavaScript &amp; TS</text>
+  <text class="sans sub" x="66" y="191">Interactive Logic</text>
+
+  <!-- Pill 4: React Native / Expo -->
+  <rect x="238" y="154" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <ellipse cx="261" cy="177" rx="9" ry="3.8" fill="none" stroke="#C77B9B" stroke-width="1.3" transform="rotate(30 261 177)"/>
+  <ellipse cx="261" cy="177" rx="9" ry="3.8" fill="none" stroke="#C77B9B" stroke-width="1.3" transform="rotate(-30 261 177)"/>
+  <circle cx="261" cy="177" r="2" fill="#E5B5C7"/>
+  <text class="sans item" x="280" y="176">React Native</text>
+  <text class="sans sub" x="280" y="191">Expo Mobile Apps</text>
+</svg>

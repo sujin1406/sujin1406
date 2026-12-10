@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" width="360" height="72" role="img" aria-labelledby="cg-title">
+  <title id="cg-title">GitHub Profile — @sujin1406</title>
+  <defs>
+    <linearGradient id="cg-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#451126"/>
+      <stop offset="100%" stop-color="#190B12"/>
+    </linearGradient>
+    <linearGradient id="cg-border" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#701A3D"/>
+      <stop offset="50%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#701A3D"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .label { font-size: 10.5px; font-weight: 600; letter-spacing: 1.8px; fill: #C77B9B; }
+    .handle { font-size: 18px; font-weight: 700; fill: #F8F0F3; }
+    @keyframes arrowSlide { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+    .arrow { animation: arrowSlide 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect x="1" y="1" width="358" height="70" rx="14" fill="url(#cg-bg)" stroke="url(#cg-border)" stroke-width="1.4"/>
+
+  <!-- GitHub Mark Container -->
+  <circle cx="40" cy="36" r="20" fill="#10070C" stroke="#701A3D" stroke-width="1.2"/>
+  <path fill="#F8F0F3" fill-rule="evenodd" clip-rule="evenodd" transform="translate(28,24) scale(1)" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+
+  <text class="mono label" x="74" y="30">GITHUB PROFILE</text>
+  <text class="sans handle" x="74" y="51">@sujin1406</text>
+
+  <g class="arrow">
+    <path d="M314 36 H330 M324 30 L330 36 L324 42" fill="none" stroke="#E5B5C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

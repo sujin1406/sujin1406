@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-labelledby="gs-title gs-desc">
+  <title id="gs-title">GitHub Statistics for @sujin1406</title>
+  <desc id="gs-desc">145 public repositories (23 original builds, 122 academic/lab forks), 3 followers, joined August 2025.</desc>
+  <defs>
+    <linearGradient id="gs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#190B12"/>
+      <stop offset="100%" stop-color="#10070C"/>
+    </linearGradient>
+    <radialGradient id="gs-glow" cx="0.88" cy="0.16" r="0.62">
+      <stop offset="0%" stop-color="#701A3D" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#190B12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gs-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#451126" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bar-clip">
+      <rect x="24" y="142" width="447" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .eyebrow { font-size: 10.5px; font-weight: 600; letter-spacing: 1.5px; fill: #C77B9B; }
+    .title { font-size: 18.5px; font-weight: 700; fill: #F8F0F3; }
+    .val { font-size: 23px; font-weight: 700; fill: #F8F0F3; }
+    .lbl { font-size: 11px; fill: #E5B5C7; }
+    .sec { font-size: 10.5px; font-weight: 600; letter-spacing: 1.3px; fill: #C77B9B; }
+    .leg { font-size: 11.5px; fill: #F8F0F3; }
+    @keyframes barIn {
+      from { transform: scaleX(0.35); }
+      to { transform: scaleX(1); }
+    }
+    .bar-anim { transform-origin: 24px 147px; animation: barIn 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="14" fill="url(#gs-bg)" stroke="#701A3D" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="14" fill="url(#gs-glow)"/>
+  <rect x="36" y="1" width="423" height="2" fill="url(#gs-top)"/>
+
+  <text class="mono eyebrow" x="24" y="27">GITHUB OVERVIEW  ·  JOINED AUG 2025</text>
+  <text class="sans title" x="24" y="48">@sujin1406 Repository Telemetry</text>
+
+  <g transform="translate(24, 62)">
+    <rect width="104" height="54" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+    <text class="sans val" x="14" y="29">145</text>
+    <text class="sans lbl" x="14" y="45">Public Repos</text>
+  </g>
+  <g transform="translate(138, 62)">
+    <rect width="104" height="54" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+    <text class="sans val" x="14" y="29">23</text>
+    <text class="sans lbl" x="14" y="45">Original Builds</text>
+  </g>
+  <g transform="translate(252, 62)">
+    <rect width="104" height="54" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+    <text class="sans val" x="14" y="29">122</text>
+    <text class="sans lbl" x="14" y="45">Lab Forks</text>
+  </g>
+  <g transform="translate(366, 62)">
+    <rect width="105" height="54" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+    <text class="sans val" x="14" y="29">3</text>
+    <text class="sans lbl" x="14" y="45">Followers</text>
+  </g>
+
+  <text class="mono sec" x="24" y="134">ORIGINAL REPO STACK (18 LANGUAGE-TAGGED)</text>
+  <rect x="24" y="142" width="447" height="10" rx="5" fill="#10070C"/>
+  <g clip-path="url(#bar-clip)">
+    <g class="bar-anim">
+      <rect x="24" y="142" width="322" height="10" fill="#E5B5C7"/>
+      <rect x="348" y="142" width="98" height="10" fill="#C77B9B"/>
+      <rect x="448" y="142" width="23" height="10" fill="#701A3D"/>
+    </g>
+  </g>
+
+  <circle cx="30" cy="171" r="4.5" fill="#E5B5C7"/>
+  <text class="sans leg" x="41" y="175">Jupyter / CV &amp; ML (13)</text>
+
+  <circle cx="206" cy="171" r="4.5" fill="#C77B9B"/>
+  <text class="sans leg" x="217" y="175">Web &amp; TS/JS (4)</text>
+
+  <circle cx="352" cy="171" r="4.5" fill="#701A3D"/>
+  <text class="sans leg" x="363" y="175">Python (1)</text>
+</svg>

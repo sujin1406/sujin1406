@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Sujin M L — AI &amp; ML, Software Engineering, and IoT Portfolio</title>
+  <desc id="hero-desc">Cinematic burgundy-themed hero banner for Sujin M L (@sujin1406), B.E. Computer Science and Engineering undergraduate.</desc>
+
+  <defs>
+    <linearGradient id="bg-base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10070C"/>
+      <stop offset="55%" stop-color="#190B12"/>
+      <stop offset="100%" stop-color="#280B19"/>
+    </linearGradient>
+
+    <radialGradient id="glow-wine" cx="0.78" cy="0.48" r="0.52">
+      <stop offset="0%" stop-color="#701A3D" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#451126" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-left" cx="0.18" cy="0.42" r="0.45">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#701A3D"/>
+      <stop offset="50%" stop-color="#E5B5C7"/>
+      <stop offset="75%" stop-color="#701A3D"/>
+      <stop offset="100%" stop-color="#451126" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="name-grad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#F8F0F3"/>
+      <stop offset="65%" stop-color="#F8F0F3"/>
+      <stop offset="100%" stop-color="#E5B5C7"/>
+    </linearGradient>
+
+    <linearGradient id="rule-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5B5C7"/>
+      <stop offset="50%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="micro-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#C77B9B" stroke-width="0.6" stroke-opacity="0.1"/>
+    </pattern>
+
+    <radialGradient id="grid-fade" cx="0.72" cy="0.5" r="0.65">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <mask id="grid-mask">
+      <rect width="1000" height="400" fill="url(#grid-fade)"/>
+    </mask>
+
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1000" height="400" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+
+    .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 2.2px; fill: #E5B5C7; }
+    .title { font-size: 68px; font-weight: 700; letter-spacing: -0.5px; fill: url(#name-grad); }
+    .role { font-size: 23px; font-weight: 500; fill: #E5B5C7; opacity: 0; }
+    .role-static { font-size: 21px; font-weight: 500; fill: #E5B5C7; opacity: 0; }
+    .subtitle { font-size: 16px; fill: #C77B9B; }
+    .sig { font-size: 13.5px; letter-spacing: 1.2px; fill: #C77B9B; }
+    .chip-txt { font-size: 11px; font-weight: 600; letter-spacing: 1.4px; fill: #E5B5C7; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.75); }
+    }
+    .live-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+
+    @keyframes orbitCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbitCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    .ring-cw { transform-origin: 785px 195px; animation: orbitCW 46s linear infinite; }
+    .ring-ccw { transform-origin: 785px 195px; animation: orbitCCW 32s linear infinite; }
+
+    @keyframes signalFlow {
+      0% { stroke-dashoffset: 160; opacity: 0.15; }
+      45% { opacity: 0.95; }
+      100% { stroke-dashoffset: 0; opacity: 0.15; }
+    }
+    .sig-line {
+      fill: none;
+      stroke: #E5B5C7;
+      stroke-width: 1.6;
+      stroke-dasharray: 28 132;
+      animation: signalFlow 4.2s ease-in-out infinite;
+    }
+
+    @keyframes nodeBreath {
+      0%, 100% { opacity: 0.65; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.28); }
+    }
+    .node-core { transform-box: fill-box; transform-origin: center; animation: nodeBreath 3.6s ease-in-out infinite; }
+
+    @keyframes roleCycle {
+      0% { opacity: 0; transform: translateY(5px); }
+      5%, 24% { opacity: 1; transform: translateY(0); }
+      29%, 100% { opacity: 0; transform: translateY(-5px); }
+    }
+    .r0 { animation: roleCycle 14s ease-in-out infinite -1.4s; }
+    .r1 { animation: roleCycle 14s ease-in-out infinite -11.9s; }
+    .r2 { animation: roleCycle 14s ease-in-out infinite -8.4s; }
+    .r3 { animation: roleCycle 14s ease-in-out infinite -4.9s; }
+
+    @keyframes floatMote {
+      0% { transform: translateY(14px); opacity: 0; }
+      30% { opacity: 0.65; }
+      75% { opacity: 0.45; }
+      100% { transform: translateY(-34px); opacity: 0; }
+    }
+    .mote { animation: floatMote 8s ease-in-out infinite; }
+
+    @keyframes scanBeam {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.9; }
+    }
+    .beam { animation: scanBeam 5s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .role { opacity: 0 !important; }
+      .role-static { opacity: 1 !important; }
+      .sig-line { opacity: 0.4; stroke-dashoffset: 0; stroke-dasharray: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="1000" height="400" fill="url(#bg-base)"/>
+    <rect width="1000" height="400" fill="url(#glow-wine)"/>
+    <rect width="1000" height="400" fill="url(#glow-left)"/>
+    <rect width="1000" height="400" fill="url(#micro-grid)" mask="url(#grid-mask)"/>
+
+    <rect class="beam" x="0" y="0" width="1000" height="2.5" fill="url(#accent-beam)"/>
+    <rect class="beam" x="0" y="397.5" width="1000" height="2.5" fill="url(#accent-beam)"/>
+
+    <path d="M22 42 L22 22 L42 22" fill="none" stroke="#701A3D" stroke-width="1.5"/>
+    <path d="M958 22 L978 22 L978 42" fill="none" stroke="#701A3D" stroke-width="1.5"/>
+    <path d="M22 358 L22 378 L42 378" fill="none" stroke="#701A3D" stroke-width="1.5"/>
+    <path d="M958 378 L978 378 L978 358" fill="none" stroke="#701A3D" stroke-width="1.5"/>
+
+    <g opacity="0.92">
+      <circle cx="785" cy="195" r="142" fill="none" stroke="#451126" stroke-width="1"/>
+      <circle class="ring-cw" cx="785" cy="195" r="126" fill="none" stroke="#701A3D" stroke-width="1.2" stroke-dasharray="10 8 2 8"/>
+      <circle class="ring-ccw" cx="785" cy="195" r="96" fill="none" stroke="#C77B9B" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 10"/>
+      <circle cx="785" cy="195" r="56" fill="#451126" fill-opacity="0.22" stroke="#701A3D" stroke-width="1"/>
+
+      <line x1="620" y1="195" x2="950" y2="195" stroke="#701A3D" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="3 6"/>
+      <line x1="785" y1="35" x2="785" y2="355" stroke="#701A3D" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="3 6"/>
+
+      <g stroke="#701A3D" stroke-width="1.1" stroke-opacity="0.65">
+        <line x1="655" y1="130" x2="735" y2="95"/>
+        <line x1="655" y1="130" x2="725" y2="195"/>
+        <line x1="655" y1="260" x2="725" y2="195"/>
+        <line x1="655" y1="260" x2="735" y2="295"/>
+        <line x1="735" y1="95" x2="785" y2="195"/>
+        <line x1="725" y1="195" x2="785" y2="195"/>
+        <line x1="735" y1="295" x2="785" y2="195"/>
+        <line x1="785" y1="195" x2="855" y2="120"/>
+        <line x1="785" y1="195" x2="865" y2="195"/>
+        <line x1="785" y1="195" x2="855" y2="270"/>
+        <line x1="855" y1="120" x2="915" y2="155"/>
+        <line x1="865" y1="195" x2="915" y2="155"/>
+        <line x1="865" y1="195" x2="915" y2="235"/>
+        <line x1="855" y1="270" x2="915" y2="235"/>
+      </g>
+
+      <path class="sig-line" d="M655 130 L735 95 L785 195 L855 120 L915 155" style="animation-delay:0s"/>
+      <path class="sig-line" d="M655 260 L725 195 L785 195 L865 195 L915 235" style="animation-delay:-1.4s"/>
+      <path class="sig-line" d="M655 130 L725 195 L785 195 L855 270 L915 235" style="animation-delay:-2.7s"/>
+
+      <g filter="url(#soft-glow)">
+        <circle class="node-core" cx="655" cy="130" r="4.5" fill="#C77B9B" style="animation-delay:0s"/>
+        <circle class="node-core" cx="655" cy="260" r="4.5" fill="#C77B9B" style="animation-delay:-1.2s"/>
+        <circle class="node-core" cx="735" cy="95" r="4" fill="#E5B5C7" style="animation-delay:-0.6s"/>
+        <circle class="node-core" cx="725" cy="195" r="4.5" fill="#E5B5C7" style="animation-delay:-1.8s"/>
+        <circle class="node-core" cx="735" cy="295" r="4" fill="#E5B5C7" style="animation-delay:-2.4s"/>
+        <circle class="node-core" cx="785" cy="195" r="8" fill="#F8F0F3" style="animation-delay:-0.3s"/>
+        <circle cx="785" cy="195" r="14" fill="none" stroke="#E5B5C7" stroke-opacity="0.55" stroke-width="1"/>
+        <circle class="node-core" cx="855" cy="120" r="4.5" fill="#E5B5C7" style="animation-delay:-0.9s"/>
+        <circle class="node-core" cx="865" cy="195" r="4.5" fill="#C77B9B" style="animation-delay:-2.1s"/>
+        <circle class="node-core" cx="855" cy="270" r="4.5" fill="#E5B5C7" style="animation-delay:-1.5s"/>
+        <circle class="node-core" cx="915" cy="155" r="5" fill="#F8F0F3" style="animation-delay:-0.4s"/>
+        <circle class="node-core" cx="915" cy="235" r="5" fill="#F8F0F3" style="animation-delay:-2.0s"/>
+      </g>
+
+      <g transform="translate(650, 52)">
+        <rect width="74" height="24" rx="12" fill="#190B12" stroke="#701A3D" stroke-width="1"/>
+        <text class="mono chip-txt" x="37" y="16" text-anchor="middle">AI / ML</text>
+      </g>
+      <g transform="translate(866, 52)">
+        <rect width="84" height="24" rx="12" fill="#190B12" stroke="#701A3D" stroke-width="1"/>
+        <text class="mono chip-txt" x="42" y="16" text-anchor="middle">FINTECH</text>
+      </g>
+      <g transform="translate(646, 326)">
+        <rect width="78" height="24" rx="12" fill="#190B12" stroke="#701A3D" stroke-width="1"/>
+        <text class="mono chip-txt" x="39" y="16" text-anchor="middle">IOT · HW</text>
+      </g>
+      <g transform="translate(868, 326)">
+        <rect width="82" height="24" rx="12" fill="#190B12" stroke="#701A3D" stroke-width="1"/>
+        <text class="mono chip-txt" x="41" y="16" text-anchor="middle">VISION</text>
+      </g>
+    </g>
+
+    <g fill="#E5B5C7">
+      <circle class="mote" cx="560" cy="310" r="1.8" style="animation-delay:0s"/>
+      <circle class="mote" cx="615" cy="160" r="1.4" style="animation-delay:-2.1s"/>
+      <circle class="mote" cx="695" cy="340" r="1.6" style="animation-delay:-4.3s"/>
+      <circle class="mote" cx="820" cy="110" r="1.5" style="animation-delay:-1.7s"/>
+      <circle class="mote" cx="935" cy="295" r="2" style="animation-delay:-5.6s"/>
+      <circle class="mote" cx="485" cy="95" r="1.4" style="animation-delay:-3.4s"/>
+    </g>
+
+    <g>
+      <rect x="64" y="64" width="352" height="30" rx="15" fill="#190B12" stroke="#701A3D" stroke-width="1"/>
+      <circle class="live-dot" cx="83" cy="79" r="4" fill="#E5B5C7"/>
+      <text class="mono eyebrow" x="97" y="83.5">B.E. CSE  ·  AI · SOFTWARE · IOT</text>
+
+      <text class="serif title" x="62" y="172">Sujin M L</text>
+
+      <rect x="64" y="194" width="380" height="2" fill="url(#rule-grad)"/>
+      <path d="M64 191 L68 195 L64 199 L60 195 Z" fill="#F8F0F3"/>
+
+      <text class="sans role r0" x="64" y="242">AI, Machine Learning &amp; Computer Vision</text>
+      <text class="sans role r1" x="64" y="242">Full-Stack Web &amp; Mobile Builder</text>
+      <text class="sans role r2" x="64" y="242">IoT &amp; Embedded Sensor Prototyper</text>
+      <text class="sans role r3" x="64" y="242">Creative Technologist &amp; Systems Thinker</text>
+      <text class="sans role-static" x="64" y="242">AI &amp; ML · Full-Stack Web · IoT Prototyping</text>
+
+      <text class="sans subtitle" x="64" y="288">Crafting responsive interfaces, intelligent ML pipelines, and connected hardware.</text>
+
+      <rect x="64" y="322" width="356" height="32" rx="6" fill="#190B12" fill-opacity="0.75" stroke="#451126" stroke-width="1"/>
+      <text class="mono sig" x="78" y="342.5">@sujin1406  //  SYSTEMS · DESIGN · DATA</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="398.5" rx="15.5" fill="none" stroke="#451126" stroke-width="1.5"/>
+  </g>
+</svg>

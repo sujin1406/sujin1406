@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-labelledby="si-title">
+  <title id="si-title">Embedded &amp; IoT Systems Skills</title>
+  <defs>
+    <linearGradient id="si-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#190B12"/>
+      <stop offset="100%" stop-color="#10070C"/>
+    </linearGradient>
+    <radialGradient id="si-glow" cx="0.12" cy="0.14" r="0.6">
+      <stop offset="0%" stop-color="#701A3D" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#190B12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="si-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#451126" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; fill: #C77B9B; }
+    .title { font-size: 20px; font-weight: 700; fill: #F8F0F3; }
+    .item { font-size: 14.5px; font-weight: 600; fill: #F8F0F3; }
+    .sub { font-size: 11px; fill: #E5B5C7; opacity: 0.82; }
+    @keyframes wave { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    .sensor-wave { animation: wave 2.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect x="0.75" y="0.75" width="458.5" height="218.5" rx="14" fill="url(#si-bg)" stroke="#701A3D" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="458.5" height="218.5" rx="14" fill="url(#si-glow)"/>
+  <rect x="30" y="1" width="400" height="2" fill="url(#si-top)"/>
+
+  <!-- Header Icon: Microcontroller Chip -->
+  <rect x="24" y="22" width="44" height="44" rx="11" fill="#451126" stroke="#701A3D" stroke-width="1"/>
+  <rect x="38" y="36" width="16" height="16" rx="3" fill="none" stroke="#E5B5C7" stroke-width="1.8"/>
+  <rect x="43" y="41" width="6" height="6" rx="1" fill="#C77B9B"/>
+  <path d="M42 32 V36 M50 32 V36 M42 52 V56 M50 52 V56 M34 40 H38 M34 48 H38 M54 40 H58 M54 48 H58" stroke="#E5B5C7" stroke-width="1.5" stroke-linecap="round"/>
+
+  <text class="mono eyebrow" x="82" y="38">HARDWARE &amp; SENSORS</text>
+  <text class="sans title" x="82" y="61">Embedded &amp; IoT Systems</text>
+
+  <line x1="24" y1="80" x2="436" y2="80" stroke="#451126" stroke-width="1.2"/>
+
+  <!-- Pill 1: Arduino Uno -->
+  <rect x="24" y="96" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <circle cx="43" cy="119" r="4.5" fill="none" stroke="#E5B5C7" stroke-width="1.6"/>
+  <circle cx="52" cy="119" r="4.5" fill="none" stroke="#C77B9B" stroke-width="1.6"/>
+  <text class="sans item" x="66" y="118">Arduino Uno</text>
+  <text class="sans sub" x="66" y="133">Microcontrollers</text>
+
+  <!-- Pill 2: Ultrasonic Sensing -->
+  <rect x="238" y="96" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <circle cx="255" cy="119" r="2.2" fill="#E5B5C7"/>
+  <path class="sensor-wave" d="M260 114 A7 7 0 0 1 260 124 M264 111 A11 11 0 0 1 264 127" fill="none" stroke="#C77B9B" stroke-width="1.6" stroke-linecap="round"/>
+  <text class="sans item" x="280" y="118">Ultrasonic</text>
+  <text class="sans sub" x="280" y="133">Proximity Sensing</text>
+
+  <!-- Pill 3: LM35 Thermal -->
+  <rect x="24" y="154" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <path d="M47 169 V181 A3.5 3.5 0 1 1 47 181" fill="none" stroke="#C77B9B" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="47" cy="183" r="3" fill="#E5B5C7"/>
+  <line x1="47" y1="172" x2="47" y2="181" stroke="#E5B5C7" stroke-width="1.6" stroke-linecap="round"/>
+  <text class="sans item" x="66" y="176">LM35 Sensors</text>
+  <text class="sans sub" x="66" y="191">Thermal Telemetry</text>
+
+  <!-- Pill 4: Circuit Prototyping -->
+  <rect x="238" y="154" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <path d="M252 177 H256 L259 171 L263 183 L266 177 H270" fill="none" stroke="#E5B5C7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="sans item" x="280" y="176">Alert Circuits</text>
+  <text class="sans sub" x="280" y="191">Hardware Design</text>
+</svg>

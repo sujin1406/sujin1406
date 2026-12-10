@@ -1,24 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t">
-<title id="t">Thanks for visiting. Sujin M L</title>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10070C"/><stop offset="1" stop-color="#190B12"/></linearGradient>
-<linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#701A3D" stop-opacity=".75"/><stop offset="1" stop-color="#451126"/></linearGradient>
-<linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#451126" stop-opacity=".9"/><stop offset="1" stop-color="#10070C"/></linearGradient>
-</defs>
-<style>
-text{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
-.ft{font-family:Georgia,'Times New Roman',serif;font-size:50px;font-weight:700;fill:#F8F0F3}
-.fs{font-size:24px;fill:#E5B5C7}
-.fc{font-size:20px;fill:#C77B9B;letter-spacing:1px}
-.tw{fill:#E5B5C7;opacity:.5}
-@keyframes sway{to{transform:translateX(-1200px)}}@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.w1{animation:sway 16s linear infinite}.w2{animation:sway 24s linear infinite reverse}.tw{animation:tw 5s ease-in-out infinite}.ft{animation:up 1s .2s both}.fs{animation:up 1s .5s both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-@media (max-width:640px){.ft{font-size:64px}.fs{font-size:34px}.fc{font-size:28px}}
-</style>
-<rect width="1200" height="240" fill="url(#bg)"/>
-<g><circle class="tw" cx="537" cy="93" r="1" style="animation-delay:-1.2s"/><circle class="tw" cx="255" cy="84" r="1.5" style="animation-delay:-4.8s"/><circle class="tw" cx="507" cy="47" r="2" style="animation-delay:-3.2s"/><circle class="tw" cx="1045" cy="10" r="1.5" style="animation-delay:-0.1s"/><circle class="tw" cx="1038" cy="54" r="1" style="animation-delay:-2.5s"/><circle class="tw" cx="815" cy="56" r="1.5" style="animation-delay:-1.6s"/><circle class="tw" cx="198" cy="76" r="2" style="animation-delay:-2.3s"/><circle class="tw" cx="482" cy="59" r="1" style="animation-delay:-0.4s"/><circle class="tw" cx="429" cy="122" r="2" style="animation-delay:-3.5s"/><circle class="tw" cx="176" cy="35" r="2" style="animation-delay:-3.7s"/><circle class="tw" cx="693" cy="32" r="1" style="animation-delay:-2.9s"/><circle class="tw" cx="182" cy="147" r="1" style="animation-delay:-1.4s"/><circle class="tw" cx="1150" cy="41" r="1.5" style="animation-delay:-4.7s"/><circle class="tw" cx="135" cy="113" r="2" style="animation-delay:-4.7s"/><circle class="tw" cx="1107" cy="73" r="1" style="animation-delay:-2.9s"/><circle class="tw" cx="844" cy="45" r="1.5" style="animation-delay:-0.1s"/><circle class="tw" cx="91" cy="23" r="1.5" style="animation-delay:-3.2s"/><circle class="tw" cx="753" cy="120" r="1" style="animation-delay:-1.3s"/><circle class="tw" cx="1052" cy="135" r="1" style="animation-delay:-3.3s"/><circle class="tw" cx="214" cy="47" r="1.5" style="animation-delay:-2.7s"/><circle class="tw" cx="55" cy="134" r="1.5" style="animation-delay:-4.6s"/><circle class="tw" cx="870" cy="10" r="1" style="animation-delay:-4.0s"/><circle class="tw" cx="319" cy="16" r="2" style="animation-delay:-0.0s"/><circle class="tw" cx="200" cy="129" r="1" style="animation-delay:-4.3s"/><circle class="tw" cx="994" cy="36" r="1" style="animation-delay:-1.2s"/><circle class="tw" cx="449" cy="32" r="1" style="animation-delay:-0.8s"/></g>
-<g class="w2"><path d="M0,184 q150,40 300,0 t300,0 t300,0 t300,0 t300,0 t300,0 t300,0 t300,0 V240 H0 Z" fill="url(#w2)"/></g>
-<g class="w1"><path d="M0,166 q150,-46 300,0 t300,0 t300,0 t300,0 t300,0 t300,0 t300,0 t300,0 V240 H0 Z" fill="url(#w1)"/></g>
-<text class="ft" x="600" y="76" text-anchor="middle">Thanks for stopping by</text>
-<text class="fs" x="600" y="116" text-anchor="middle">Building thoughtful software where AI, data and design meet.</text>
-<text class="fc" x="600" y="222" text-anchor="middle">© 2026 SUJIN M L</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Thanks for visiting — Sujin M L (@sujin1406)</title>
+  <defs>
+    <linearGradient id="f-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10070C"/>
+      <stop offset="100%" stop-color="#190B12"/>
+    </linearGradient>
+    <linearGradient id="wave-back" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#701A3D" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#451126" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="wave-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10070C"/>
+    </linearGradient>
+    <linearGradient id="f-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#451126" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="f-clip">
+      <rect x="0" y="0" width="1000" height="200" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+
+    .f-title { font-size: 36px; font-weight: 700; fill: #F8F0F3; }
+    .f-sub { font-size: 16px; fill: #E5B5C7; }
+    .f-meta { font-size: 12.5px; letter-spacing: 1.6px; fill: #C77B9B; }
+
+    @keyframes driftBack {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-36px); }
+    }
+    @keyframes driftFront {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(30px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.85); }
+      50% { opacity: 0.9; transform: scale(1.25); }
+    }
+    .w-back { animation: driftBack 11s ease-in-out infinite; }
+    .w-front { animation: driftFront 9s ease-in-out infinite; }
+    .star { transform-box: fill-box; transform-origin: center; animation: twinkle 4.5s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#f-clip)">
+    <rect width="1000" height="200" fill="url(#f-bg)"/>
+    <rect x="0" y="0" width="1000" height="2" fill="url(#f-beam)"/>
+
+    <g fill="#E5B5C7">
+      <circle class="star" cx="110" cy="36" r="1.5" style="animation-delay:-0.4s"/>
+      <circle class="star" cx="215" cy="64" r="1.2" style="animation-delay:-1.9s"/>
+      <circle class="star" cx="310" cy="28" r="1.8" style="animation-delay:-3.1s"/>
+      <circle class="star" cx="430" cy="48" r="1.1" style="animation-delay:-2.2s"/>
+      <circle class="star" cx="595" cy="34" r="1.6" style="animation-delay:-0.9s"/>
+      <circle class="star" cx="715" cy="58" r="1.3" style="animation-delay:-3.8s"/>
+      <circle class="star" cx="820" cy="30" r="1.8" style="animation-delay:-1.3s"/>
+      <circle class="star" cx="910" cy="66" r="1.4" style="animation-delay:-2.7s"/>
+      <circle class="star" cx="155" cy="92" r="1.2" style="animation-delay:-4.1s"/>
+      <circle class="star" cx="865" cy="96" r="1.2" style="animation-delay:-0.7s"/>
+    </g>
+
+    <path class="w-back" d="M-60 132 C 120 96, 280 166, 480 128 C 680 90, 840 160, 1080 120 L1080 220 L-60 220 Z" fill="url(#wave-back)"/>
+    <path class="w-front" d="M-60 152 C 160 182, 340 122, 540 154 C 740 184, 880 130, 1080 156 L1080 220 L-60 220 Z" fill="url(#wave-front)"/>
+
+    <text class="serif f-title" x="500" y="74" text-anchor="middle">Thanks for exploring</text>
+    <text class="sans f-sub" x="500" y="106" text-anchor="middle">Always learning, prototyping, and shipping thoughtful software.</text>
+    <text class="mono f-meta" x="500" y="158" text-anchor="middle">SUJIN M L  ·  @SUJIN1406  ·  BUILT WITH PRECISION</text>
+
+    <rect x="0.75" y="0.75" width="998.5" height="198.5" rx="15.5" fill="none" stroke="#451126" stroke-width="1.5"/>
+  </g>
 </svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-labelledby="sa-title">
+  <title id="sa-title">AI, Machine Learning &amp; Computer Vision Skills</title>
+  <defs>
+    <linearGradient id="sa-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#190B12"/>
+      <stop offset="100%" stop-color="#10070C"/>
+    </linearGradient>
+    <radialGradient id="sa-glow" cx="0.12" cy="0.14" r="0.6">
+      <stop offset="0%" stop-color="#701A3D" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#190B12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sa-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C77B9B"/>
+      <stop offset="100%" stop-color="#451126" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; fill: #C77B9B; }
+    .title { font-size: 20px; font-weight: 700; fill: #F8F0F3; }
+    .item { font-size: 14.5px; font-weight: 600; fill: #F8F0F3; }
+    .sub { font-size: 11px; fill: #E5B5C7; opacity: 0.82; }
+    @keyframes nodePulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+    .np { animation: nodePulse 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect x="0.75" y="0.75" width="458.5" height="218.5" rx="14" fill="url(#sa-bg)" stroke="#701A3D" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="458.5" height="218.5" rx="14" fill="url(#sa-glow)"/>
+  <rect x="30" y="1" width="400" height="2" fill="url(#sa-top)"/>
+
+  <!-- Header Icon: Neural Constellation -->
+  <rect x="24" y="22" width="44" height="44" rx="11" fill="#451126" stroke="#701A3D" stroke-width="1"/>
+  <g stroke="#C77B9B" stroke-width="1.3">
+    <line x1="36" y1="36" x2="46" y2="44"/>
+    <line x1="36" y1="52" x2="46" y2="44"/>
+    <line x1="46" y1="44" x2="56" y2="36"/>
+    <line x1="46" y1="44" x2="56" y2="52"/>
+  </g>
+  <g class="np" fill="#E5B5C7">
+    <circle cx="36" cy="36" r="2.6"/>
+    <circle cx="36" cy="52" r="2.6"/>
+    <circle cx="46" cy="44" r="3.2" fill="#F8F0F3"/>
+    <circle cx="56" cy="36" r="2.6"/>
+    <circle cx="56" cy="52" r="2.6"/>
+  </g>
+
+  <text class="mono eyebrow" x="82" y="38">INTELLIGENT SYSTEMS</text>
+  <text class="sans title" x="82" y="61">AI, ML &amp; Computer Vision</text>
+
+  <line x1="24" y1="80" x2="436" y2="80" stroke="#451126" stroke-width="1.2"/>
+
+  <!-- Pill 1: Python & scikit-learn -->
+  <rect x="24" y="96" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <circle cx="47" cy="119" r="8" fill="none" stroke="#C77B9B" stroke-width="1.5"/>
+  <path d="M43 119 H51 M47 115 V123" stroke="#E5B5C7" stroke-width="1.5" stroke-linecap="round"/>
+  <text class="sans item" x="66" y="118">Python &amp; ML</text>
+  <text class="sans sub" x="66" y="133">scikit-learn · Data</text>
+
+  <!-- Pill 2: OpenCV -->
+  <rect x="238" y="96" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <path d="M252 119 C256 113, 266 113, 270 119 C266 125, 256 125, 252 119 Z" fill="none" stroke="#C77B9B" stroke-width="1.5"/>
+  <circle cx="261" cy="119" r="2.5" fill="#E5B5C7"/>
+  <text class="sans item" x="280" y="118">OpenCV</text>
+  <text class="sans sub" x="280" y="133">Image Processing</text>
+
+  <!-- Pill 3: YOLOv8 / v11 -->
+  <rect x="24" y="154" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <path d="M39 173 V169 H43 M51 169 H55 V173 M39 181 V185 H43 M51 185 H55 V181" fill="none" stroke="#E5B5C7" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="47" cy="177" r="2.5" fill="#C77B9B"/>
+  <text class="sans item" x="66" y="176">YOLOv8 / v11</text>
+  <text class="sans sub" x="66" y="191">Object Detection</text>
+
+  <!-- Pill 4: Deep Learning & LLMs -->
+  <rect x="238" y="154" width="198" height="46" rx="10" fill="#10070C" stroke="#451126" stroke-width="1.2"/>
+  <path d="M261 168 L263.5 174.5 L270 177 L263.5 179.5 L261 186 L258.5 179.5 L252 177 L258.5 174.5 Z" fill="none" stroke="#E5B5C7" stroke-width="1.5" stroke-linejoin="round"/>
+  <text class="sans item" x="280" y="176">DL &amp; LLM Tools</text>
+  <text class="sans sub" x="280" y="191">CNNs · Prompting</text>
+</svg>
