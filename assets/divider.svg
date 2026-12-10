@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30" role="presentation" aria-hidden="true">
+<defs><linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#701A3D" stop-opacity="0"/><stop offset=".5" stop-color="#C77B9B"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></linearGradient></defs>
+<style>
+@keyframes run{from{transform:translateX(-500px)}to{transform:translateX(500px)}}
+.dot{fill:#E5B5C7;animation:run 6s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="100" y="14" width="1000" height="2" fill="url(#l)"/>
+<path d="M600 7 L607 15 L600 23 L593 15 Z" fill="#C77B9B"/>
+<circle class="dot" cx="600" cy="15" r="3"/>
+</svg>
